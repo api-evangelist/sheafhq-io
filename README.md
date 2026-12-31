@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sheaf is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://sheafhq.io/
+Sheaf is a third-party execution recorder for AI agents, currently in Developer Preview. It intercepts MCP tool calls at the proxy boundary, signs each event outside the agent process with Ed25519, hash-chains the record, batches events into Merkle epochs and anchors epoch roots on Base L2, producing a portable .sheaf receipt or Dispute Bundle that verifies offline without trusting Sheaf's servers. It also ships a local agent firewall that blocks unauthorized tool calls. The verifier, recorder and firewall are MIT-licensed and free; a few hosted endpoints are pay-per-call via x402 in USDC.
+
+**Areas:** Company · AI Agents · MCP · Audit Logging · Verification · Cryptography · Blockchain · Agent Firewall · Open Source
+
+## Sheaf on APIs.io
+
+Everything profiled for Sheaf is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sheafhq-io/](https://apis.io/providers/sheafhq-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Sheaf Recorder API](https://apis.io/apis/sheafhq-io/sheaf-recorder-api/) — Sheaf's hosted execution recorder. Agents submit signed MCP tool-call envelopes to POST /events, which the recorder co-signs and hash-chains; free reads…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Sheaf consent document v1](https://apis.io/schemas/sheafhq-io/sheafhq-io-consent-document-1.schema/)
+- [Sheaf delegation document v1](https://apis.io/schemas/sheafhq-io/sheafhq-io-delegation-document-1.schema/)
+- [Sheaf identity inception v1 (SAP)](https://apis.io/schemas/sheafhq-io/sheafhq-io-identity-1.schema/)
+- [Sheaf relying-party identity pins v1 (SAP)](https://apis.io/schemas/sheafhq-io/sheafhq-io-identity-pins-1.schema/)
+- [Sheaf mandate document v1](https://apis.io/schemas/sheafhq-io/sheafhq-io-mandate-document-1.schema/)
+- [Sheaf runtime policy v1](https://apis.io/schemas/sheafhq-io/sheafhq-io-policy-1.schema/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sheaf Authentication](https://apis.io/security/sheafhq-io/sheafhq-io-authentication/)
+- [Sheaf Domain Security](https://apis.io/security/sheafhq-io/sheafhq-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Sheaf Plans Pricing](https://apis.io/plans/sheafhq-io/sheafhq-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Sheaf Rate Limits](https://apis.io/rate-limits/sheafhq-io/sheafhq-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sheafhq.io/)
+- [Documentation](https://sheafhq.io/how-it-works)
+- [Getting started](https://github.com/sheafhq/sheaf/tree/main/simulation)
+- [GitHub](https://github.com/sheafhq)
+
+## API Evangelist rating
+
+**Kin Score 29.0** — thin · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 14.3 |
+| Contract governance | 16.4 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 23.0 |
+
+**Agent readiness 14.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | three_quarters (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 11.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sheafhq-io/](https://apis.io/providers/sheafhq-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sheaf: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sheafhq-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
